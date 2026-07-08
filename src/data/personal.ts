@@ -19,7 +19,7 @@ export const PERSONAL = {
 
   location: 'Riyadh, Saudi Arabia',
 
-  cvPath: '/Ali-Almaghrabi-CV.pdf',
+  cvPath: 'Ali_Almaghrabi_CV.pdf',
 
   linkedin: 'https://www.linkedin.com/in/ali-almaghrabi',
 
