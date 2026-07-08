@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(100, 150)">
+    <rect width="96" height="96" rx="24" fill="url(#accent)"/>
+    <text x="48" y="62" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif"
+          font-size="44" font-weight="800" fill="#ffffff">AA</text>
+  </g>
+  <text x="100" y="350" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="76"
+        font-weight="800" fill="#ffffff">Ali Almaghrabi</text>
+  <text x="100" y="420" font-family="Inter, sans-serif" font-size="34" font-weight="600"
+        fill="url(#accent)">Electronics Engineer · Project Manager · Software Engineer</text>
+  <text x="100" y="480" font-family="Inter, sans-serif" font-size="26" fill="#94A3B8">
+    Bridging Engineering, Project Management, and Technology
+  </text>
+  <text x="100" y="516" font-family="Inter, sans-serif" font-size="26" fill="#94A3B8">
+    to Deliver Innovative Solutions.
+  </text>
+</svg>

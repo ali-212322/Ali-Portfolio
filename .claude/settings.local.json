@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat)",
+      "Bash(python3 /tmp/genpdf.py)",
+      "Bash(python3 -c \"import sys; d=open\\('public/Ali-Almaghrabi-CV.pdf','rb'\\).read\\(\\); print\\('valid header' if d[:5]==b'%PDF-' else 'BAD'\\); print\\('EOF ok' if b'%%EOF' in d[-10:] else 'no eof'\\)\")",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"preview HTTP %{http_code}\\\\n\" http://localhost:4173/)",
+      "Bash(curl -s -o /dev/null -w \"favicon HTTP %{http_code}\\\\n\" http://localhost:4173/favicon.svg)",
+      "Bash(curl -s -o /dev/null -w \"CV pdf HTTP %{http_code}\\\\n\" http://localhost:4173/Ali-Almaghrabi-CV.pdf)",
+      "Bash(curl -s http://localhost:4173/)",
+      "Bash(kill %1)"
+    ]
+  }
+}
